@@ -1,0 +1,38 @@
+{
+ "split": "dev",
+ "episodes_kept": 78,
+ "episodes_by_type": {
+  "fraud": 16,
+  "normal": 26,
+  "hard_negative": 25,
+  "variant_fraud": 11
+ },
+ "cap_per_type": {},
+ "capped_out_episode_ids": [],
+ "rows": 398,
+ "actions_before_wait_subsample": {
+  "device_observation": 141,
+  "wait": 372,
+  "external_lookup": 20,
+  "final_decision": 78
+ },
+ "actions_final": {
+  "wait": 159,
+  "device_observation": 141,
+  "final_decision": 78,
+  "external_lookup": 20
+ },
+ "final_labels": {
+  "normal": 51,
+  "fraud": 27
+ },
+ "rows_from_retried_steps": 16,
+ "dropped_over_max_len": 0,
+ "skipped_forced_or_unaccepted": 0,
+ "chat_template_2b_vs_9b_mismatch": 0,
+ "tokens": {
+  "max": 1842,
+  "mean": 1045.9
+ },
+ "wait_share_cap": 0.4
+}
